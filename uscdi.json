@@ -1,0 +1,40 @@
+{
+	"patient": {
+		"encounters": {
+			"encounter": [
+				{
+					"Status": "completed"
+				}
+			]
+		},
+		"demographics": [
+			{
+				"birthSex": [
+					{
+						"Text": "",
+						"codings": [
+							{
+								"Code": "M"
+							}
+						]
+					}
+				]
+			},
+			{
+				"birthDate": "1960-03-03"
+			},
+			{
+				"race": [
+					{
+						"Text": "Black or African American",
+						"codings": [
+							{
+								"Code": "2054-5"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

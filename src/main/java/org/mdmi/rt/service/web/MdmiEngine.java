@@ -408,9 +408,8 @@ public class MdmiEngine {
 		return result;
 	}
 
-	@PostMapping(path = "byvalue", consumes = {
-			MediaType.APPLICATION_XML_VALUE, MediaType.APPLICATION_JSON_VALUE }, produces = {
-					MediaType.APPLICATION_XML_VALUE, MediaType.APPLICATION_JSON_VALUE })
+	@PostMapping(path = "byvalue", consumes = MediaType.ALL_VALUE, produces = {
+			MediaType.APPLICATION_XML_VALUE, MediaType.APPLICATION_JSON_VALUE })
 	public String transformation2(@Context HttpServletRequest req, @RequestParam("source") String source,
 			@RequestParam("target") String target, @RequestBody String message) throws Exception {
 		logger.debug("DEBUG Start transformation ");
